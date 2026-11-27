@@ -8,10 +8,10 @@
 
 A GitHub Action that keeps your OpenTofu/Terraform code up to date by automatically opening PRs when new versions are available for:
 
-- **Providers** — via the OpenTofu registry API
-- **Helm charts** — via Helm repo `index.yaml`
-- **Modules** — via the OpenTofu/Terraform registry API
-- **Container images** — via Docker Hub and GHCR OCI registry APIs
+- **Providers**: via the OpenTofu registry API
+- **Helm charts**: via Helm repo `index.yaml`
+- **Modules**: via the OpenTofu/Terraform registry API
+- **Container images**: via Docker Hub and GHCR OCI registry APIs
 
 ## Usage
 
@@ -62,7 +62,7 @@ See [`examples/basic.yml`](examples/basic.yml) and [`examples/advanced.yml`](exa
 | `~> 1.2` | Minor bumped within major; cross-major flagged for manual review |
 | `~> 1.2.3` | Patch bumped within major.minor; cross-minor bumped to `~> 1.3.0` |
 
-Major version bumps are never applied automatically — they appear in the PR body under **"Major bumps — manual review required"**.
+Major version bumps are never applied automatically, they appear in the PR body under **"Major bumps, manual review required"**.
 
 ## Supported image registries
 
@@ -74,7 +74,7 @@ Major version bumps are never applied automatically — they appear in the PR bo
 
 ## Related
 
-- [argocd-gitops-updater-action](https://github.com/drumandbytes/argocd-gitops-updater-action) — auto-updates container image tags in ArgoCD GitOps repos
+- [argocd-gitops-updater-action](https://github.com/drumandbytes/argocd-gitops-updater-action), auto-updates container image tags in ArgoCD GitOps repos
 
 ## How it was made
 
