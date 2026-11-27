@@ -62,7 +62,7 @@ See [`examples/basic.yml`](examples/basic.yml) and [`examples/advanced.yml`](exa
 | `~> 1.2` | Minor bumped within major; cross-major flagged for manual review |
 | `~> 1.2.3` | Patch bumped within major.minor; cross-minor bumped to `~> 1.3.0` |
 
-Major version bumps are never applied automatically, they appear in the PR body under **"Major bumps, manual review required"**.
+Major version bumps are never applied automatically; they appear in the PR body under **"Major bumps, manual review required"**.
 
 ## Supported image registries
 

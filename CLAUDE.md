@@ -21,7 +21,7 @@ Constraint bumping (`new_constraint()` in `update_versions.py`):
 - `~> 1.2` → bumped within the same major; a cross-major update is flagged for manual review, not applied.
 - `~> 1.2.3` → bumped within major.minor; a cross-minor update rewrites to `~> 1.3.0`.
 
-Major bumps are never auto-applied, they land in the PR body under "Major bumps, manual review required". Image registry support is Docker Hub + GHCR only; Quay/GCR/ECR are unimplemented.
+Major bumps are never auto-applied; they land in the PR body under "Major bumps, manual review required". Image registry support is Docker Hub + GHCR only; Quay/GCR/ECR are unimplemented.
 
 ## Test / lint
 
