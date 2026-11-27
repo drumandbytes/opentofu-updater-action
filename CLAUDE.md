@@ -30,8 +30,8 @@ uv run --with pytest --with pytest-asyncio --with 'aiohttp>=3.9.0,<3.12' --with 
 ruff check . && ruff format --check .
 ```
 
-No committed venv. CI (`python-action-ci.yml@v1` reusable workflow) gates on `ruff check`, `ruff format --check`, **and** `pytest`, `ruff check` passing alone is not sufficient, formatting drift fails CI separately.
+No committed venv. CI (`python-action-ci.yml@v1` reusable workflow) gates on `ruff check`, `ruff format --check`, **and** `pytest`; `ruff check` passing alone is not sufficient, formatting drift fails CI separately.
 
 ## Release mechanism
 
-release-please (`release-type: simple`, no `v` component in tag) opens the release PR as `dnb-robot[bot]`. Auto-merge (`auto-merge.yml@v1` reusable workflow) is restricted to `patch-only-authors: ["dnb-robot[bot]"]` and merges via an app token (`use-app-token-for-merge: true`), a plain `GITHUB_TOKEN` merge wouldn't cascade into the next release-please run. Minor/major release PRs need a human merge. Consumers pin `@v1`; `move-floating-tags: true` keeps that tag following releases.
+release-please (`release-type: simple`, no `v` component in tag) opens the release PR as `dnb-robot[bot]`. Auto-merge (`auto-merge.yml@v1` reusable workflow) is restricted to `patch-only-authors: ["dnb-robot[bot]"]` and merges via an app token (`use-app-token-for-merge: true`); a plain `GITHUB_TOKEN` merge wouldn't cascade into the next release-please run. Minor/major release PRs need a human merge. Consumers pin `@v1`; `move-floating-tags: true` keeps that tag following releases.
