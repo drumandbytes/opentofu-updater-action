@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A composite GitHub Action (`drumandbytes/opentofu-updater-action`) that scans `.tf` files and opens PRs bumping OpenTofu/Terraform provider, module, Helm chart, and container image versions. All logic lives in one script, `.github/scripts/update_versions.py`, run by `action.yml`'s composite steps, there's no package/CLI entry point.
+A composite GitHub Action (`drumandbytes/opentofu-updater-action`) that scans `.tf` files and opens PRs bumping OpenTofu/Terraform provider, module, Helm chart, and container image versions. All logic lives in one script, `.github/scripts/update_versions.py`, run by `action.yml`'s composite steps; there's no package/CLI entry point.
 
 Sibling repo [argocd-gitops-updater-action](https://github.com/drumandbytes/argocd-gitops-updater-action) does the equivalent for ArgoCD/Helm image tags; same shape, different domain. Don't assume identical internals.
 
