@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.9](https://github.com/drumandbytes/opentofu-updater-action/compare/v1.0.8...v1.0.9) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** bump peter-evans/create-pull-request ([692f628](https://github.com/drumandbytes/opentofu-updater-action/commit/692f6283c305ab32843e6e80063d60488aa3929b))
+
 ## [1.0.8](https://github.com/drumandbytes/opentofu-updater-action/compare/v1.0.7...v1.0.8) (2026-11-21)
 
 
